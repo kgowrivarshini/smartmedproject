@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Add Medicine - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="add_medicine" data-protected="1" data-poll="0">
+<div class="app">
+<header class="bar"><a class="back" href="medicines.html" aria-label="Back">←</a><h1><span id="title">Add Medicine</span></h1></header>
+<form id="medForm">
+<label class="lbl">Medicine Name <span class="req">*</span></label><div class="field"><span>💊</span><input id="name" placeholder="Enter medicine name" required maxlength="100"></div><label class="lbl">Prescribed Dosage <span class="req">*</span></label><div class="field"><span>🥄</span><input id="dosage" placeholder="e.g. 1 Tablet, 5 ml" required maxlength="50"></div><label class="lbl">Reminder Time <span class="req">*</span></label><div class="field"><span>🕘</span><input id="time" type="time" required></div><label class="lbl">Repeat</label><div class="field"><span>📆</span><select id="repeat"><option value="daily">Daily</option><option value="weekly">Weekly</option></select></div><div class="chips hidden" id="days"></div><label class="lbl">Before / After Food</label><div class="field"><span>🍽️</span><select id="food"><option value="before">Before Food</option><option value="after">After Food</option><option value="none">Any time</option></select></div><label class="lbl">Notes (Optional)</label><div class="field"><span>📝</span><input id="notes" placeholder="Add any notes…" maxlength="300"></div>
+<button class="btn" type="submit">Save Reminder</button></form>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

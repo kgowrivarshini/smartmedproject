@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Login - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="login" data-protected="0" data-poll="0">
+<div class="app">
+
+<div class="logo"><img src="assets/logo.svg" alt="SmartMed logo"><h1>SmartMed</h1><p>Medicine Reminder<br>with Voice Assistant</p></div>
+<form id="loginForm">
+<div class="field"><span>✉️</span><input id="identifier" placeholder="Email or Mobile Number" required autocomplete="username"></div><div class="field"><span>🔒</span><input id="password" type="password" placeholder="Password" required autocomplete="current-password"><button type="button" class="eye" id="togglePw" aria-label="Show or hide password">👁️</button></div>
+<p class="center"><a class="link" id="forgot" href="#">Forgot Password?</a></p>
+<button class="btn" type="submit">Login</button></form>
+<div class="or">OR</div>
+<p class="center">Don't have an account? <a class="link" href="register.html">Register</a></p>
+<p class="demo-note">Sample login: mobile <b>9876543210</b> / password <b>Demo@1234</b> (after running <code>python seed.py</code>)</p>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

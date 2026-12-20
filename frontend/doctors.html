@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Doctors - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="doctors" data-protected="1" data-poll="1">
+<div class="app">
+<header class="bar"><a class="back" href="dashboard.html" aria-label="Back">←</a><h1>Our Doctors</h1></header>
+<p class="demo-note">Demo data: these doctors and appointments are sample records stored in your own database, not a real booking service.</p><div class="field"><span>🔍</span><input id="search" placeholder="Search doctor or specialization…"></div>
+<div id="docList"></div>
+<div id="booking" class="card hidden"><h3>Book: <span id="selDoc"></span></h3>
+<p class="muted">Choose a date</p><div class="chips" id="dates"></div>
+<p class="muted">Choose a time slot</p><div class="chips" id="slots"></div>
+<button class="btn" id="book">Book Appointment</button></div>
+<h3 style="margin-top:20px">My Appointments</h3><div id="appts"></div>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

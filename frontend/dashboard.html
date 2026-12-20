@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="dashboard" data-protected="1" data-poll="1">
+<div class="app">
+
+<div class="bar teal"><button id="menuBtn" aria-label="Menu">☰</button><h1>SmartMed</h1><button onclick="location.href='dashboard.html'" aria-label="Refresh">🔔</button></div>
+<nav id="menu" class="menu hidden"><a href="medicines.html">💊 My Medicines</a><a href="voice_reminder.html">🎙️ Voice Assistant</a><a href="doctors.html">📅 Doctors</a><a href="sos.html">🆘 SOS Emergency</a><a href="#" data-logout>🚪 Logout</a></nav>
+<div class="hero"><div>Take care of<br>your health!<div id="welcome" style="font-size:14px;font-weight:600;margin-top:6px"></div></div><b>💊</b></div>
+<div class="stats"><div class="ok"><strong id="sTaken">0</strong>Taken</div><div><strong id="sPending">0</strong>Remaining</div><div class="bad"><strong id="sMissed">0</strong>Not confirmed</div></div>
+<div class="card"><span class="muted">⏰ Next medicine reminder</span><div id="nextBox" style="margin-top:4px">Loading…</div></div>
+<div class="grid">
+<a class="tile" href="medicines.html"><b>💊</b>My Medicines</a><a class="tile" href="doctors.html"><b>📅</b>Book Doctor Appointment</a>
+<a class="tile" href="voice_reminder.html"><b>🎙️</b>Voice Assistant</a><a class="tile sos" href="sos.html"><b>📞</b>SOS Emergency</a></div>
+<h3>Today's Schedule</h3><div id="schedule"></div>
+<div class="card"><span class="muted">👪 Guardian contact</span><div id="guardian" style="margin-top:4px"></div></div>
+<div class="banner" id="banner"></div>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

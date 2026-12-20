@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Create Account - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="register" data-protected="0" data-poll="0">
+<div class="app">
+<header class="bar"><a class="back" href="login.html" aria-label="Back">←</a><h1>Create Account</h1></header>
+<form id="regForm">
+<div class="sec"><i>👤</i>Patient Details</div>
+<div class="field"><span>👤</span><input id="full_name" placeholder="Full Name" required></div><div class="field"><span>🎂</span><input id="age" type="number" min="1" max="120" placeholder="Age" required></div><div class="radios"><span>⚥ Gender</span><label><input type="radio" name="gender" value="male">Male</label><label><input type="radio" name="gender" value="female">Female</label><label><input type="radio" name="gender" value="other">Other</label></div><div class="field"><span>🩸</span><select id="blood_group"><option value="">Blood Group (optional)</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></div><div class="field"><span>📞</span><input id="mobile" type="tel" placeholder="Mobile Number" required></div><div class="field"><span>✉️</span><input id="email" type="email" placeholder="Email (optional, for login)"></div><div class="field"><span>🔒</span><input id="password" type="password" minlength="6" placeholder="Create Password (min 6 characters)" required autocomplete="new-password"></div><div class="field"><span>🌐</span><select id="language"><option value="te">Preferred Language: తెలుగు (Telugu)</option><option value="en" selected>Preferred Language: English</option><option value="hi">Preferred Language: हिंदी (Hindi)</option></select></div>
+<div class="sec"><i>🛡️</i>Guardian Details</div>
+<div class="field"><span>👤</span><input id="g_name" placeholder="Guardian Name" required></div><div class="field"><span>🤝</span><select id="g_rel"><option>Son</option><option>Daughter</option><option>Spouse</option><option>Parent</option><option>Sibling</option><option>Other</option></select></div><div class="field"><span>📞</span><input id="g_mobile" type="tel" placeholder="Guardian Mobile Number" required></div><div class="field"><span>✉️</span><input id="g_email" type="email" placeholder="Email Address (optional)"></div>
+<label class="check"><input type="checkbox" id="notify_guardian" checked>Enable guardian notifications</label>
+<div class="sec"><i>⚙️</i>Preferences</div>
+<label class="check"><input type="checkbox" id="voice_enabled" checked>Enable voice reminders</label>
+<label class="check"><input type="checkbox" id="alarm_enabled" checked>Enable alarm notifications</label>
+<label class="check"><input type="checkbox" id="family_alerts" checked>Enable family alerts</label>
+<button class="btn" type="submit">Register</button></form>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

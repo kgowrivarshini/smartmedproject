@@ -1,0 +1,3 @@
+// Backend address. Change this one line when the API moves (e.g. to a server or for the mobile app).
+// You can also set window.SMARTMED_API_BASE before this file loads.
+const API_BASE = window.SMARTMED_API_BASE || "http://localhost:8000/api";

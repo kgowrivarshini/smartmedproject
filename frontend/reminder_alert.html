@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Medicine Reminder - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="reminder_alert" data-protected="1" data-poll="0">
+<div class="app">
+
+<div class="bell">🔔</div>
+<div class="alertbox"><h2 class="big">Medicine Reminder</h2><p class="big" id="medName" style="font-size:22px;margin:8px 0 0">…</p>
+<p class="center" style="margin:2px 0"><b id="medTime"></b> · <span id="medDose"></span></p></div>
+<p class="timer" id="timer"></p>
+<button class="btn green" id="took">✔ I Took Medicine</button>
+<button class="btn orange" id="snooze">🕒 Snooze 2 min</button>
+<button class="btn ghost small" id="again">🔊 Play voice again</button>
+<p class="center muted">Switching off the alarm does not count. Please press “I Took Medicine” to confirm.<br>Take your medicine for better health ❤️</p>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Alert - SmartMed</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css"><script>window.addEventListener("error",function(e){var d=document.createElement("div");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#b71c1c;color:#fff;padding:8px;font:13px sans-serif;z-index:999";d.textContent="Script error: "+e.message+" ("+String(e.filename||"").split("/").pop()+":"+e.lineno+")";(document.body||document.documentElement).appendChild(d)});</script>
+</head>
+<body data-page="family_alert" data-protected="1" data-poll="0">
+<div class="app">
+
+<div class="warn">⚠️</div><h2 class="big red">Medicine Not Taken!</h2>
+<p class="center" style="margin:10px 0 0"><b id="patient"></b><br><span id="fTime"></span><br><span class="red" id="fStatus"></span><br><span class="muted" id="gName"></span></p>
+<button class="btn ghost" id="notify">👤 Notify Guardian (Email)</button>
+<button class="btn" id="sms">💬 Send SMS</button>
+<a class="btn ghost" id="call" href="#">📞 Call Guardian</a>
+<h3>Alerts sent</h3><div id="log"></div>
+<p class="center"><a class="link" id="late" href="#">Patient has now taken it - mark as taken</a></p>
+<p class="center"><a class="link" href="dashboard.html">← Dashboard</a></p>
+</div>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/pages.js"></script>
+</body></html>
